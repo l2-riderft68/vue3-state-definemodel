@@ -24,7 +24,7 @@
 
 <script setup lang="ts">
 import LabeledContainer from '../components/LabeledContainer.vue'
-import { Contact } from './Model.ts'
+import { Contact } from './Model'
 import { useDetailsEditor } from './useDetailsEditor'
 
 const selected = defineModel<Contact|undefined>({
